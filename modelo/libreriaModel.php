@@ -1,6 +1,6 @@
 <?php
 class libreriaModel {
-    private $xmlFile = 'model/datos/libreria.xml';
+    private $xmlFile = __DIR__ . '/datos/libreria.xml';
     public function mostrarLibreria(){
         if (file_exists($this->xmlFile)) {
             $libreria = simplexml_load_file($this->xmlFile);//convierte el fichero xml en un objeto
@@ -11,4 +11,3 @@ class libreriaModel {
     }
 }
 
-?>
