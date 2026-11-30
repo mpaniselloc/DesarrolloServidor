@@ -1,14 +1,15 @@
+<?php if (!isset($this)) { http_response_code(403); exit; } ?>
 <div class="contenedor-modulos">
-    <a class="modulo" href="gestionClientes.php">
+    <div class="modulo">
         <div class="icono icono-clientes"></div>
-        <p>Gestión Clientes</p>
-    </a>
+        <p><a href="gestionUsuarios.php">Gestión Clientes</a></p>
+    </div>
     <div class="modulo">
         <div class="icono icono-libros"></div>
         <p>Gestión Libros</p>
     </div>
-    <a class="modulo" href="gestionPedidos.php">
+    <div class="modulo">
         <div class="icono icono-pedidos"></div>
-        <p>Gestión Pedidos</p>
-    </a>
+        <a href="gestionPedidos.php"><p>Gestión Pedidos</p></a>
+    </div>
 </div>

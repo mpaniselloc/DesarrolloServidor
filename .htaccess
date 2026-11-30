@@ -1,0 +1,8 @@
+# Hola, dejo este fichero porque es una manera de impedir que el fichero config.ini pueda ser visible desde el cliente
+# Impide el acceso desde el navegador al fichero config.ini,
+# protegiendo las credenciales de conexión a la base de datos.
+# PHP puede seguir accediendo al fichero internamente.
+
+<Files "config.ini">
+    Require all denied
+</Files>

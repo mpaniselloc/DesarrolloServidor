@@ -4,7 +4,15 @@
     padding: 0;
     box-sizing: border-box;
 }
-
+a {
+    text-decoration: none;
+}
+a:visited{
+    color: #000;
+}
+a:hover {
+    color: #ff6347; /* Color al pasar el ratón por encima */
+}
 body {
     font-family: Arial, sans-serif;
 }
@@ -233,6 +241,9 @@ font-weight: 700;
     font-size: 14px;
     font-weight: bold;
 }
+.modulo a:visited{
+    color:#ff6347;
+}
 
 /* Estilos para los iconos */
 .icono {
@@ -256,70 +267,39 @@ font-weight: 700;
 .icono-pedidos {
     mask-image: url('icono-pedidos.svg'); /* Reemplazar con la ruta del icono */
 }
-
-/* Enlace de los módulos del panel de administración */
-a.modulo {
-    color: inherit;
-    text-decoration: none;
-}
-
-/* Tabla de gestión de clientes */
-.tabla-contenedor {
-    overflow-x: auto;
-}
-
-.tabla-usuarios {
-    width: 100%;
-    border-collapse: collapse;
-    background-color: white;
-}
-
-.tabla-usuarios th,
-.tabla-usuarios td {
-    padding: 10px;
-    border: 1px solid #ddd;
-    text-align: left;
-}
-
-.tabla-usuarios th {
-    background-color: #333;
-    color: #fff;
-}
-
-/* Botones dentro de la tabla: sin ancho completo */
-.tabla-usuarios form {
-    margin: 0;
-}
-
-.tabla-usuarios button {
-    width: auto;
-    padding: 6px 12px;
-    font-size: 14px;
-}
-/* Enlace Modificar y botón Eliminar uno al lado del otro */
-.acciones {
+.listado {
+    width: 80%;
+    margin: 20px auto;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  
+  .listado-header {
     display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
-/* Mensaje de error de los formularios */
-.mensaje-error {
-    color: #c0392b;
-    font-weight: bold;
-}
-
-/* El enlace Modificar con el mismo aspecto que el botón Eliminar */
-.acciones a {
-    display: inline-block;
-    padding: 6px 12px;
-    font-size: 14px;
-    color: white;
     background-color: #333;
-    border-radius: 4px;
-    text-decoration: none;
-}
-
-.acciones a:hover {
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+  }
+  
+  .listado-row {
+    display: flex;
+    border-top: 1px solid #ddd;
+    padding: 10px;
+    background-color: #f9f9f9;
+  }
+  
+  .listado-row:nth-child(even) {
+    background-color: #e9e9e9;
+  }
+  
+  .col {
+    flex: 1;
+    text-align: center;
+  }
+  
+  /* Efecto hover en las filas */
+  .listado-row:hover {
     background-color: #ff6347;
-}
+  }

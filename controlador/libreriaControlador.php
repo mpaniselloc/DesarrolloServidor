@@ -1,5 +1,5 @@
 <?php
-require_once 'model/libreriaModel.php';
+require_once __DIR__ . '/../modelo/libreriaModel.php';
 class libreriaControlador {
     private $libreria;
     public function __construct() {
@@ -7,9 +7,8 @@ class libreriaControlador {
      }
      public function listadoLibros(){
         $libros = $this->libreria->mostrarLibreria();
-        include 'vista/userVista.php';
+        include __DIR__ . '/../vista/userVista.php';
      }
 
 }
 
-?>
